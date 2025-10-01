@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>WS1 JavaScript Exercises</title>
+</head>
+<body>
+    <h1>Workshop 1: JS Exercises</h1>
+
+    <h2>Exercise 1: Dog's Age</h2>
+    <p>Results in console.</p>
+
+    <h2>Exercise 2: Debugging</h2>
+    <p>Check console for outputs.</p>
+
+    <script>
+        // Exercise 1: Dog's Age
+        // Function to convert human years to dog years
+        function dogYears(age) {
+            return age * 7;
+        }
+
+        // testing the function
+        console.log(dogYears(10)); // 70
+        console.log(dogYears(5));  // 35
+        console.log(dogYears(1));  // 7
+
+        // Exercise 2: Debugging
+        // Original code had some mistakes, fixed them
+
+        let i = 5; // added missing semicolon
+        let j = 10; // added missing semicolon
+        let k = 25; // okay
+        let l = "Joe"; // fixed by adding quotes
+
+        const arr = [3, 5, 7];
+
+        if (i < j) {
+            console.log("i"); // i is less than j
+        } else if (j > k) {
+            console.log("k");
+        } else {
+            console.log("j"); // fixed missing quote
+        }
+
+        // fixed for-loop so it doesn't go out of array bounds
+        for (let index = 0; index < arr.length; index++) {
+            console.log(arr[index]);
+        }
+
+        /*
+        Summary of fixes:
+        1. Added missing semicolons.
+        2. Put quotes around Joe.
+        3. Fixed missing quote in console.log("j").
+        4. Fixed for-loop to not go past array length.
+        */
+    </script>
+</body>
+</html>
